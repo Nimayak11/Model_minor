@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+.venv/
+
+# Node / frontend (if any)
+node_modules/
+dist/
+build/
+
+# OS / editor
+.DS_Store
+.vscode/
+
+data/audio/
+!data/audio/audio.wav
+
+outputs/
+
